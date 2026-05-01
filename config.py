@@ -1,12 +1,12 @@
 import os
 
 # Telegram API Credentials
-API_ID = int(os.getenv("API_ID", "1234567"))  # Replace with your API ID
-API_HASH = os.getenv("API_HASH", "your_api_hash")  # Replace with your API Hash
-BOT_TOKEN = os.getenv("BOT_TOKEN", "your_bot_token")  # Replace with your Bot Token
+API_ID = int(os.getenv("API_ID", "34819591"))  # Replace with your API ID
+API_HASH = os.getenv("API_HASH", "4b9f4d8277c53505fb95bebfc93302e5")  # Replace with your API Hash
+BOT_TOKEN = os.getenv("BOT_TOKEN", "8253794373:AAF936qwuqzT-AyrguxJ9FowJKZ8yKWbJ18")  # Replace with your Bot Token
 
 # Sudo Users (Admin IDs)
-SUDO_USERS = [123456789]  # Replace with your Telegram User ID
+SUDO_USERS = [6891530912]  # Replace with your Telegram User ID
 
 # Database Configuration
 DB_NAME = "bot_scraper.db"
